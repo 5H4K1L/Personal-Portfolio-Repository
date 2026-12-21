@@ -31,6 +31,5 @@ Dark, quiet, no personal details — just the work.
 
 <div align="center">
 
-No name. No face. Just commits.
 
 </div>
