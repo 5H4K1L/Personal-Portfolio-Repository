@@ -22,10 +22,12 @@ Dark, quiet, no personal details — just the work.
 | [Radxa-Cubie-A5E-ImmortalWrt](https://github.com/5H4K1L/Radxa-Cubie-A5E-ImmortalWrt) | ImmortalWrt firmware with working 5GHz Wi-Fi |
 | [Kali-Cubie-A5E](https://github.com/5H4K1L/Kali-Cubie-A5E) | Headless Kali Linux CLI image, pentesting tools built in |
 | VoucherWrt | Voucher Wi-Fi captive portal for OpenWrt (private, for now) |
+| [Cubie-Telegram-Bot](https://github.com/5H4K1L/Cubie-Telegram-Bot) | Control an OpenWrt/ImmortalWrt router from Telegram — status, clients, Wi-Fi, reboot |
+| [Web-Experiments](https://github.com/5H4K1L/Web-Experiments) | Small interactive web ideas — mouse tracking, infinite scroll and more |
 
 ## Stack
 
-`OpenWrt` · `ImmortalWrt` · `Linux` · `Shell` · `GitHub Actions` · `arm64`
+`OpenWrt` · `ImmortalWrt` · `Linux` · `Shell` · `JavaScript` · `GitHub Actions` · `arm64`
 
 ---
 
